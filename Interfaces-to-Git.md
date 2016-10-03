@@ -1,5 +1,3 @@
-# Interfaces to Git
-
 There are three primary ways to work with a repository hosted on GitHub: on the GitHub website, using the Git GUI, or using command-line Git.
 
 ## GitHub website
