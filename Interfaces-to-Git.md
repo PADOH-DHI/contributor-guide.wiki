@@ -39,7 +39,7 @@ The bash interface also includes tools in addition to Git, such as grep,
 
 The number of features in Git can be intimidating, but you'll only use a handful of them in day-to-day work:
 
-- `git fetch`
+- `git pull`
 - `git checkout`
 - `git add`
 - `git commit`
